@@ -25,4 +25,4 @@ Proyek ini menggunakan library berikut untuk fungsionalitas dan tampilan:
 4. **Build & Run**: Tekan `F6` untuk menjalankan aplikasi.
 
 ---
-Dibuat dengan ❤️ oleh [Nama Kamu]
+Dibuat dengan ❤️ oleh [Mufiz Aja]
